@@ -1,0 +1,963 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+
+  <!-- Google Site Verification (placeholder) -->
+  <meta name="google-site-verification" content="your-verification-code" />
+
+  <!-- Google tag (gtag.js) - NEW TRACKING CODE -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18316314060"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'AW-18316314060');
+  </script>
+
+  <!-- Event snippet for conversion (call/outbound) -->
+  <script>
+    function gtag_report_conversion(url) {
+      var callback = function () {
+        if (typeof(url) != 'undefined') {
+          window.location = url;
+        }
+      };
+      gtag('event', 'conversion', {
+        'send_to': 'AW-18316314060/wr2hCNDKudMcEMyL851E',
+        'event_callback': callback
+      });
+      return false;
+    }
+  </script>
+
+  <!-- Call & WhatsApp tracking with conversion -->
+  <script>
+    function makePhoneCall(phoneNumber) {
+      var cleanNumber = String(phoneNumber).replace(/[\s\-]/g, '');
+      if (!cleanNumber.startsWith('+') && !cleanNumber.startsWith('00')) {
+        if (cleanNumber.startsWith('965')) {
+          cleanNumber = '+' + cleanNumber;
+        } else {
+          cleanNumber = '+965' + cleanNumber;
+        }
+      }
+      var telUrl = 'tel:' + cleanNumber;
+      if (typeof gtag_report_conversion === 'function') {
+        gtag_report_conversion(telUrl);
+      }
+      setTimeout(function() {
+        window.location.href = telUrl;
+      }, 150);
+      return false;
+    }
+
+    function trackWhatsAppClick(url) {
+      if (typeof gtag_report_conversion === 'function') {
+        gtag_report_conversion(url);
+      }
+      setTimeout(function() {
+        window.open(url, '_blank');
+      }, 150);
+      return false;
+    }
+  </script>
+
+  <!-- Structured Data for Taxi Service -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "TaxiService",
+      "name": "تاكسي الكويت - خدمة فورية 24 ساعة",
+      "description": "تاكسي الكويت، تاكسي في أي وقت، يجيك الحين وين ماكنت، خدمة سريعة وآمنة، رقم الاتصال 60640760",
+      "telephone": "+96560640760",
+      "areaServed": "Kuwait",
+      "availableLanguage": ["ar"],
+      "openingHours": "Mo-Su 00:00-23:59",
+      "priceRange": "$$"
+    }
+  </script>
+
+  <title>تاكسي الكويت | تاكسي في أي وقت | 60640760</title>
+  <meta name="description" content="✅ تاكسي الكويت، تاكسي في أي وقت، يجيك الحين وين ماكنت، خدمة 24 ساعة، رقم الاتصال 60640760">
+  <meta name="keywords" content="تاكسي الكويت, تاكسي, تاكسي في أي وقت, تاكسي 24 ساعة, سيارة أجرة الكويت, رقم تاكسي الكويت, 60640760">
+  <meta name="location" content="Kuwait">
+
+  <!-- Fonts & Performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    :root {
+      --yellow-dark: #F9A825;
+      --yellow-gold: #FBC02D;
+      --yellow-soft: #FFF9C4;
+      --black-deep: #1E1E1E;
+      --black-soft: #2D2D2D;
+      --gray-charcoal: #3E3E3E;
+      --white-cream: #FFFDF5;
+      --call-btn: #E65100;
+      --whatsapp-green: #25D366;
+      --shadow-glow: 0 0 30px rgba(251, 192, 45, 0.4);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Cairo', sans-serif;
+    }
+
+    body {
+      background: var(--black-deep);
+      color: var(--white-cream);
+      line-height: 1.6;
+    }
+
+    /* SCROLLING BANNER - YELLOW & BLACK */
+    .scrolling-banner {
+      background: var(--yellow-dark);
+      color: var(--black-deep);
+      padding: 14px 0;
+      overflow: hidden;
+      font-weight: 900;
+      font-size: 1.2rem;
+      border-bottom: 4px solid var(--black-deep);
+      box-shadow: 0 4px 20px rgba(0,0,0,0.6);
+    }
+
+    .scrolling-content {
+      display: inline-block;
+      white-space: nowrap;
+      animation: scroll 20s linear infinite;
+      padding-left: 100%;
+      letter-spacing: 0.5px;
+    }
+
+    @keyframes scroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-100%); }
+    }
+
+    /* NAVBAR - BLACK & YELLOW */
+    .navbar {
+      background: var(--black-deep);
+      padding: 0.8rem 2rem;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 6px 25px rgba(0,0,0,0.8);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      border-bottom: 4px solid var(--yellow-dark);
+    }
+
+    .logo {
+      font-size: 1.8rem;
+      color: var(--yellow-gold);
+      font-weight: 900;
+      text-shadow: 2px 2px 0 rgba(0,0,0,0.5);
+      background: rgba(255,255,255,0.05);
+      padding: 0.3rem 1.5rem;
+      border-radius: 50px;
+      backdrop-filter: blur(4px);
+      border: 1px solid var(--yellow-dark);
+    }
+
+    .phone-display {
+      background: var(--yellow-dark);
+      color: var(--black-deep);
+      font-weight: 900;
+      font-size: 1.4rem;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      padding: 0.7rem 1.8rem;
+      border-radius: 60px;
+      box-shadow: 0 4px 20px rgba(249, 168, 37, 0.6);
+      border: 2px solid var(--white-cream);
+    }
+
+    .phone-display:hover {
+      transform: scale(1.07) rotate(-1deg);
+      background: var(--white-cream);
+      color: var(--black-deep);
+      box-shadow: 0 8px 35px rgba(249, 168, 37, 0.9);
+    }
+
+    /* HERO - BLACK & YELLOW GLOW */
+    .hero {
+      background: radial-gradient(circle at 30% 30%, #2D2D2D, #0A0A0A);
+      color: var(--white-cream);
+      padding: 5rem 2rem 7rem;
+      text-align: center;
+      min-height: 70vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+      border-bottom: 8px solid var(--yellow-gold);
+    }
+
+    .hero::before {
+      content: "🚖 🚕 🚗 🚙 🚘";
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      font-size: 10rem;
+      opacity: 0.04;
+      white-space: nowrap;
+      pointer-events: none;
+      animation: floatCars 35s linear infinite;
+    }
+
+    @keyframes floatCars {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    .hero::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: radial-gradient(circle at 70% 30%, rgba(251, 192, 45, 0.15), transparent 60%);
+    }
+
+    .hero h1, .hero p, .hero-buttons {
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero h1 {
+      font-size: 3.2rem;
+      margin-bottom: 1.8rem;
+      font-weight: 900;
+      text-shadow: 4px 4px 20px rgba(0,0,0,0.7);
+      animation: fadeInUp 0.8s ease;
+      background: linear-gradient(135deg, #FBC02D, #F9A825, #F57F17);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .hero p {
+      font-size: 1.6rem;
+      max-width: 800px;
+      margin: 0 auto 2rem;
+      color: var(--yellow-soft);
+      font-weight: 700;
+      text-shadow: 2px 2px 10px rgba(0,0,0,0.6);
+      animation: fadeInUp 1s ease;
+    }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .hero-buttons {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1.5rem;
+      margin-top: 2.5rem;
+      animation: fadeInUp 1.2s ease;
+    }
+
+    .hero-btn {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      padding: 1.2rem 3rem;
+      border-radius: 80px;
+      color: var(--black-deep);
+      text-decoration: none;
+      font-weight: 900;
+      transition: all 0.3s;
+      background: var(--yellow-gold);
+      font-size: 1.5rem;
+      box-shadow: 0 10px 30px rgba(251, 192, 45, 0.5);
+      border: none;
+      cursor: pointer;
+      letter-spacing: 0.5px;
+    }
+
+    .hero-btn:hover {
+      transform: translateY(-8px) scale(1.03);
+      box-shadow: 0 16px 45px rgba(251, 192, 45, 0.8);
+      filter: brightness(1.05);
+      background: var(--white-cream);
+    }
+
+    .secondary-btn {
+      background: var(--call-btn);
+      color: white;
+      animation: pulseGlow 2s infinite;
+      box-shadow: 0 10px 30px rgba(230, 81, 0, 0.6);
+    }
+
+    .secondary-btn:hover {
+      background: #FF6D00;
+      box-shadow: 0 16px 45px rgba(230, 81, 0, 0.9);
+    }
+
+    .whatsapp-btn {
+      background: var(--whatsapp-green);
+      color: white;
+      box-shadow: 0 10px 30px rgba(37, 211, 102, 0.5);
+    }
+
+    .whatsapp-btn:hover {
+      background: #20b85f;
+      box-shadow: 0 16px 45px rgba(37, 211, 102, 0.8);
+    }
+
+    @keyframes pulseGlow {
+      0% { transform: scale(1); box-shadow: 0 8px 25px rgba(230, 81, 0, 0.5); }
+      50% { transform: scale(1.05); box-shadow: 0 16px 45px rgba(230, 81, 0, 0.8); }
+      100% { transform: scale(1); box-shadow: 0 8px 25px rgba(230, 81, 0, 0.5); }
+    }
+
+    .hours-badge {
+      background: var(--yellow-dark);
+      color: var(--black-deep);
+      padding: 0.8rem 2.5rem;
+      border-radius: 60px;
+      font-weight: 900;
+      display: inline-block;
+      margin-bottom: 2rem;
+      animation: pulseGold 2.5s infinite;
+      box-shadow: 0 6px 25px rgba(249, 168, 37, 0.6);
+      font-size: 1.3rem;
+      border: 2px solid var(--white-cream);
+      position: relative;
+      z-index: 2;
+    }
+
+    @keyframes pulseGold {
+      0% { transform: scale(1); box-shadow: 0 8px 25px rgba(249, 168, 37, 0.4); }
+      50% { transform: scale(1.04); box-shadow: 0 16px 45px rgba(249, 168, 37, 0.8); }
+      100% { transform: scale(1); box-shadow: 0 8px 25px rgba(249, 168, 37, 0.4); }
+    }
+
+    /* SERVICES SECTION - BLACK & YELLOW */
+    .services {
+      padding: 5rem 2rem;
+      background: var(--black-soft);
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 3rem;
+      color: var(--yellow-gold);
+      font-size: 2.5rem;
+      font-weight: 900;
+      text-shadow: 2px 2px 0 rgba(0,0,0,0.4);
+      position: relative;
+    }
+
+    .section-title::after {
+      content: "";
+      display: block;
+      width: 120px;
+      height: 6px;
+      background: linear-gradient(90deg, #F9A825, #FBC02D, #F9A825);
+      margin: 0.8rem auto 0;
+      border-radius: 10px;
+      box-shadow: 0 2px 15px rgba(249, 168, 37, 0.5);
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2.5rem;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .service-card {
+      background: var(--black-deep);
+      padding: 2.5rem 2rem;
+      border-radius: 35px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+      transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      border-bottom: 6px solid var(--yellow-dark);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .service-card::before {
+      content: '';
+      position: absolute;
+      top: -30px;
+      right: -30px;
+      width: 140px;
+      height: 140px;
+      background: radial-gradient(circle, rgba(249, 168, 37, 0.15), transparent);
+      border-radius: 50%;
+    }
+
+    .service-card:hover {
+      transform: translateY(-15px) scale(1.01);
+      box-shadow: 0 30px 60px rgba(0,0,0,0.6);
+      border-color: var(--yellow-gold);
+    }
+
+    .service-icon {
+      font-size: 3.5rem;
+      color: var(--yellow-gold);
+      margin-bottom: 1rem;
+      display: inline-block;
+      background: rgba(249, 168, 37, 0.2);
+      padding: 1rem;
+      border-radius: 25px;
+    }
+
+    .service-list {
+      padding-right: 20px;
+      line-height: 2.2;
+      font-size: 1.05rem;
+    }
+    .service-list li {
+      margin-bottom: 0.8rem;
+      position: relative;
+      padding-right: 30px;
+      list-style: none;
+    }
+    .service-list li::before {
+      content: "✅";
+      color: var(--yellow-gold);
+      font-weight: bold;
+      position: absolute;
+      right: 0;
+    }
+
+    /* FLOATING BUTTONS */
+    .floating-btns {
+      position: fixed;
+      bottom: 2.5rem;
+      right: 2rem;
+      display: flex;
+      flex-direction: column;
+      z-index: 1000;
+      gap: 1.2rem;
+    }
+
+    .floating-btn {
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+      padding: 1.2rem 2.2rem;
+      border-radius: 80px;
+      color: var(--black-deep);
+      background: var(--yellow-gold);
+      text-decoration: none;
+      font-weight: 900;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+      border: none;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      font-size: 1.1rem;
+    }
+
+    .floating-btn:hover {
+      transform: scale(1.12);
+      box-shadow: 0 16px 45px rgba(251, 192, 45, 0.6);
+    }
+
+    .floating-secondary {
+      background: var(--call-btn);
+      color: white;
+    }
+
+    .floating-whatsapp {
+      background: var(--whatsapp-green);
+      color: white;
+    }
+
+    /* FEATURES / WHY US */
+    .why-us {
+      padding: 5rem 2rem;
+      background: var(--black-deep);
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 2rem;
+      max-width: 1200px;
+      margin: 3rem auto 0;
+    }
+
+    .feature-item {
+      text-align: center;
+      padding: 2.5rem 1.5rem;
+      background: var(--black-soft);
+      border-radius: 45px;
+      transition: all 0.3s;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.3);
+      border: 1px solid rgba(249, 168, 37, 0.2);
+    }
+
+    .feature-item:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 25px 50px rgba(0,0,0,0.5);
+      border-color: var(--yellow-gold);
+    }
+
+    .feature-icon {
+      font-size: 3.5rem;
+      color: var(--yellow-gold);
+      margin-bottom: 1rem;
+      display: inline-block;
+      background: rgba(249, 168, 37, 0.15);
+      padding: 0.8rem;
+      border-radius: 30px;
+    }
+
+    /* PACKAGES */
+    .packages {
+      padding: 5rem 2rem;
+      background: var(--black-soft);
+    }
+
+    .packages-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2.5rem;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .package-card {
+      background: var(--black-deep);
+      padding: 2.8rem 2rem;
+      border-radius: 40px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+      text-align: center;
+      transition: all 0.4s;
+      border-top: 8px solid var(--yellow-dark);
+    }
+
+    .package-card:hover {
+      transform: translateY(-15px);
+      box-shadow: 0 30px 60px rgba(0,0,0,0.6);
+      border-color: var(--yellow-gold);
+    }
+
+    .package-title {
+      font-size: 1.8rem;
+      color: var(--yellow-gold);
+      margin-bottom: 1rem;
+      font-weight: 900;
+    }
+
+    .package-price {
+      font-size: 1.4rem;
+      color: var(--white-cream);
+      font-weight: bold;
+      margin-bottom: 1.5rem;
+    }
+
+    .package-features {
+      list-style: none;
+      padding: 0;
+      margin-bottom: 2rem;
+      line-height: 2.4;
+    }
+    .package-features li::before {
+      content: "✅";
+      margin-left: 0.5rem;
+      color: var(--yellow-gold);
+    }
+
+    .package-btn {
+      display: inline-block;
+      padding: 1rem 2.2rem;
+      background: var(--yellow-dark);
+      color: var(--black-deep);
+      text-decoration: none;
+      border-radius: 60px;
+      font-weight: 900;
+      transition: all 0.3s;
+      border: none;
+      cursor: pointer;
+      box-shadow: 0 8px 20px rgba(249, 168, 37, 0.4);
+      font-size: 1.1rem;
+    }
+
+    .package-btn:hover {
+      background: var(--yellow-gold);
+      transform: scale(1.06);
+      box-shadow: 0 12px 30px rgba(249, 168, 37, 0.6);
+    }
+
+    /* TESTIMONIALS */
+    .testimonials {
+      padding: 5rem 2rem;
+      background: var(--black-deep);
+    }
+
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 2rem;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .testimonial-card {
+      background: var(--black-soft);
+      padding: 2.5rem;
+      border-radius: 35px;
+      box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+      transition: transform 0.3s;
+      border-right: 5px solid var(--yellow-gold);
+    }
+    .testimonial-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+    }
+    .testimonial-text {
+      color: var(--white-cream);
+    }
+    .testimonial-author {
+      color: var(--yellow-gold);
+      font-weight: 700;
+      margin-top: 1rem;
+    }
+
+    /* CONTACT FORM */
+    .contact-form {
+      padding: 5rem 2rem;
+      background: var(--black-soft);
+    }
+
+    .form-container {
+      max-width: 600px;
+      margin: 0 auto;
+      background: var(--black-deep);
+      padding: 3rem;
+      border-radius: 45px;
+      box-shadow: 0 25px 50px rgba(0,0,0,0.5);
+      border: 1px solid rgba(249, 168, 37, 0.2);
+    }
+
+    .form-group {
+      margin-bottom: 1.5rem;
+    }
+    .form-group label {
+      display: block;
+      font-weight: 700;
+      margin-bottom: 0.4rem;
+      color: var(--yellow-gold);
+    }
+    .form-group input, .form-group select, .form-group textarea {
+      width: 100%;
+      padding: 0.9rem 1.2rem;
+      border: 2px solid var(--gray-charcoal);
+      border-radius: 30px;
+      font-size: 1rem;
+      transition: border 0.3s;
+      background: var(--black-soft);
+      color: var(--white-cream);
+    }
+    .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+      outline: none;
+      border-color: var(--yellow-gold);
+      box-shadow: 0 0 0 4px rgba(251, 192, 45, 0.2);
+    }
+    .form-group textarea {
+      min-height: 100px;
+      resize: vertical;
+    }
+
+    .submit-btn {
+      background: var(--yellow-dark);
+      color: var(--black-deep);
+      border: none;
+      padding: 1.2rem 2rem;
+      border-radius: 80px;
+      font-weight: 900;
+      cursor: pointer;
+      transition: all 0.3s;
+      width: 100%;
+      font-size: 1.2rem;
+      box-shadow: 0 6px 20px rgba(249, 168, 37, 0.3);
+    }
+
+    .submit-btn:hover {
+      background: var(--yellow-gold);
+      transform: scale(1.03);
+      box-shadow: 0 10px 30px rgba(249, 168, 37, 0.5);
+    }
+
+    .contact-info {
+      background: var(--black-deep);
+      padding: 2.5rem;
+      border-radius: 40px;
+      text-align: center;
+      margin-top: 2.5rem;
+      border: 3px solid var(--yellow-dark);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    }
+    .contact-info i {
+      color: var(--yellow-gold);
+    }
+    .contact-info strong {
+      color: var(--yellow-gold);
+      cursor: pointer;
+    }
+
+    /* SEARCH TAGS */
+    .search-tags {
+      padding: 3rem 2rem;
+      background: var(--black-soft);
+    }
+    .search-tags .service-tag {
+      background: var(--black-deep);
+      color: var(--yellow-gold);
+      font-weight: bold;
+      border: 2px solid var(--yellow-dark);
+      padding: 0.5rem 1.2rem;
+      border-radius: 60px;
+      font-size: 0.95rem;
+      transition: all 0.3s;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.3);
+      display: inline-block;
+      margin: 4px;
+    }
+
+    .search-tags .service-tag:hover {
+      transform: scale(1.05);
+      background: var(--yellow-gold);
+      color: var(--black-deep);
+      border-color: var(--black-deep);
+    }
+
+    /* FOOTER */
+    .simple-footer {
+      background: var(--black-deep);
+      color: var(--white-cream);
+      border-top: 6px solid var(--yellow-dark);
+      padding: 2.5rem 2rem;
+      text-align: center;
+    }
+
+    .footer-phone {
+      font-weight: 900;
+      font-size: 1.8rem;
+      cursor: pointer;
+      margin: 1rem 0;
+      transition: transform 0.2s;
+      display: inline-block;
+      background: var(--yellow-dark);
+      color: var(--black-deep);
+      padding: 0.5rem 2.5rem;
+      border-radius: 60px;
+      box-shadow: 0 4px 20px rgba(249, 168, 37, 0.4);
+    }
+
+    .footer-phone:hover {
+      transform: scale(1.08);
+      background: var(--yellow-gold);
+      box-shadow: 0 8px 35px rgba(249, 168, 37, 0.7);
+    }
+
+    @media (max-width: 768px) {
+      .hero h1 { font-size: 2.2rem; }
+      .hero p { font-size: 1.2rem; }
+      .section-title { font-size: 1.8rem; }
+      .navbar { padding: 0.6rem 1rem; }
+      .logo { font-size: 1.2rem; padding: 0.2rem 0.8rem; }
+      .phone-display { font-size: 1rem; padding: 0.4rem 1rem; }
+      .hero-btn { font-size: 1.1rem; padding: 1rem 2rem; }
+      .floating-btns { right: 1rem; bottom: 1.5rem; }
+      .floating-btn { padding: 0.8rem 1.5rem; font-size: 0.9rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="scrolling-banner">
+    <div class="scrolling-content">
+      🚖 تاكسي الكويت - تاكسي في أي وقت - يجيك الحين وين ماكنت - خدمة 24 ساعة - اتصل الآن: 60640760 🚖
+    </div>
+  </div>
+
+  <nav class="navbar">
+    <div class="logo">🚕 تاكسي الكويت</div>
+    <div class="phone-display" onclick="makePhoneCall('60640760')">
+      <i class="fas fa-phone-alt"></i> 60640760
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="hours-badge">
+      <i class="fas fa-clock"></i> خدمة 24 ساعة | تاكسي الكويت - تاكسي في أي وقت
+    </div>
+    <h1>🚖 تاكسي الكويت .. يجيك الحين وين ماكنت 🚖</h1>
+    <p>✅ تاكسي 24 ساعة - طلب سيارة أجرة فوري - خدمة سريعة وآمنة - جميع مناطق الكويت - رقم الاتصال 60640760</p>
+    <div class="hero-buttons">
+      <button class="hero-btn secondary-btn" onclick="makePhoneCall('60640760')">
+        <i class="fas fa-phone-volume"></i> اطلب التاكسي الآن
+      </button>
+      <button class="hero-btn whatsapp-btn" onclick="trackWhatsAppClick('https://wa.me/96560640760')">
+        <i class="fab fa-whatsapp"></i> واتساب فوري
+      </button>
+    </div>
+  </section>
+
+  <section class="services">
+    <h2 class="section-title">خدمات التاكسي في الكويت</h2>
+    <div class="services-grid">
+      <div class="service-card">
+        <i class="fas fa-taxi service-icon"></i>
+        <h3 style="color: var(--yellow-gold);">تاكسي فوري</h3>
+        <ul class="service-list">
+          <li>تاكسي في أي وقت</li>
+          <li>يجيك الحين وين ماكنت</li>
+          <li>سيارات حديثة ونظيفة</li>
+          <li>سائقون محترفون</li>
+        </ul>
+      </div>
+      <div class="service-card">
+        <i class="fas fa-clock service-icon"></i>
+        <h3 style="color: var(--yellow-gold);">خدمة 24 ساعة</h3>
+        <ul class="service-list">
+          <li>تاكسي ليلاً ونهاراً</li>
+          <li>الاستجابة الفورية</li>
+          <li>متابعة الطلب</li>
+          <li>أسعار تنافسية</li>
+        </ul>
+      </div>
+      <div class="service-card">
+        <i class="fas fa-map-marked-alt service-icon"></i>
+        <h3 style="color: var(--yellow-gold);">تغطية كل الكويت</h3>
+        <ul class="service-list">
+          <li>جميع المناطق</li>
+          <li>حولي، السالمية، الفروانية</li>
+          <li>الجهراء، الأحمدي</li>
+          <li>العاصمة، مبارك الكبير</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="why-us">
+    <h2 class="section-title">لماذا تاكسي الكويت؟</h2>
+    <div class="features">
+      <div class="feature-item"><i class="fas fa-bolt feature-icon"></i><h3 style="color: var(--yellow-gold);">سرعة فائقة</h3><p>نصل إليك في أسرع وقت ممكن</p></div>
+      <div class="feature-item"><i class="fas fa-shield-alt feature-icon"></i><h3 style="color: var(--yellow-gold);">أمان وثقة</h3><p>سائقون مرخصون وسيارات مؤمنة</p></div>
+      <div class="feature-item"><i class="fas fa-hand-holding-usd feature-icon"></i><h3 style="color: var(--yellow-gold);">أسعار شفافة</h3><p>بدون مفاجآت، تعرفة واضحة</p></div>
+      <div class="feature-item"><i class="fas fa-phone-alt feature-icon"></i><h3 style="color: var(--yellow-gold);">حجز سهل</h3><p>اتصل أو واتساب، نرد فوراً</p></div>
+    </div>
+  </section>
+
+  <section class="packages">
+    <h2 class="section-title">باقات التاكسي حسب احتياجك</h2>
+    <div class="packages-grid">
+      <div class="package-card">
+        <h3 class="package-title">تاكسي عادي</h3>
+        <div class="package-price">سيارة 4 ركاب</div>
+        <ul class="package-features"><li>رحلات داخل المدينة</li><li>تاكسي فوري</li><li>تكييف هواء</li><li>خدمة 24 ساعة</li></ul>
+        <button class="package-btn" onclick="makePhoneCall('60640760')">اطلب التاكسي</button>
+      </div>
+      <div class="package-card">
+        <h3 class="package-title">تاكسي عائلي</h3>
+        <div class="package-price">سيارة 7 ركاب</div>
+        <ul class="package-features"><li>مناسب للعائلات</li><li>مساحة واسعة</li><li>مقاعد أطفال</li><li>خدمة VIP</li></ul>
+        <button class="package-btn" onclick="makePhoneCall('60640760')">اطلب التاكسي</button>
+      </div>
+      <div class="package-card">
+        <h3 class="package-title">تاكسي مطار</h3>
+        <div class="package-price">استقبال وتوصيل</div>
+        <ul class="package-features"><li>مطار الكويت</li><li>متابعة الرحلة</li><li>انتظار مجاني</li><li>سيارة فاخرة</li></ul>
+        <button class="package-btn" onclick="makePhoneCall('60640760')">اطلب التاكسي</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="testimonials">
+    <h2 class="section-title">آراء عملائنا</h2>
+    <div class="testimonials-grid">
+      <div class="testimonial-card"><p class="testimonial-text">"أفضل خدمة تاكسي في الكويت، يجي الحين وين ما أكون. سريع ومحترم."</p><p class="testimonial-author">- عبدالله - حولي</p></div>
+      <div class="testimonial-card"><p class="testimonial-text">"تاكسي في أي وقت، حتى في منتصف الليل استجابوا فوراً. شكراً لكم."</p><p class="testimonial-author">- نورا - السالمية</p></div>
+      <div class="testimonial-card"><p class="testimonial-text">"رقم 60640760 أنقذني في موقف طارئ، سيارة نظيفة وسائق خلوق."</p><p class="testimonial-author">- محمد - الفروانية</p></div>
+    </div>
+  </section>
+
+  <section class="contact-form" id="contact">
+    <h2 class="section-title">اطلب تاكسي الكويت الآن - 60640760</h2>
+    <div class="form-container">
+      <form id="contactForm">
+        <div class="form-group"><label for="name">الاسم الكامل</label><input type="text" id="name" required></div>
+        <div class="form-group"><label for="phone">رقم الهاتف</label><input type="tel" id="phone" required></div>
+        <div class="form-group"><label for="area">المنطقة (حولي، السالمية، الفروانية، الجهراء، مبارك الكبير، الأحمدي، العاصمة)</label><input type="text" id="area" required></div>
+        <div class="form-group"><label for="service">نوع الخدمة</label><select id="service"><option>تاكسي عادي</option><option>تاكسي عائلي</option><option>تاكسي مطار</option><option>تاكسي فاخر</option><option>توصيل طلبات</option></select></div>
+        <div class="form-group"><label for="message">تفاصيل الرحلة (موقع الانطلاق، الوجهة، الوقت)</label><textarea id="message" placeholder="مثال: من حولي إلى المطار الساعة 10 صباحاً"></textarea></div>
+        <button type="submit" class="submit-btn"><i class="fas fa-taxi"></i> اطلب التاكسي فوراً</button>
+      </form>
+    </div>
+    <div class="contact-info">
+      <i class="fas fa-phone-alt"></i> <strong onclick="makePhoneCall('60640760')">رقم التاكسي: 60640760</strong><br>
+      <i class="fab fa-whatsapp"></i> واتساب 24 ساعة: <strong onclick="trackWhatsAppClick('https://wa.me/96560640760')" style="cursor:pointer;">60640760</strong><br>
+      <i class="fas fa-map-marker-alt"></i> نغطي جميع مناطق الكويت: حولي، الفروانية، العاصمة، الجهراء، مبارك الكبير، الأحمدي، السالمية<br>
+      <i class="fas fa-clock"></i> تاكسي في أي وقت - يجيك الحين وين ماكنت
+    </div>
+  </section>
+
+  <div class="search-tags">
+    <h3 style="text-align: center; color: var(--yellow-gold); font-weight: 900; margin-bottom: 2rem;">كلمات البحث الأكثر شيوعاً للتاكسي في الكويت</h3>
+    <div class="tags-container" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 8px;">
+      <span class="service-tag">تاكسي الكويت</span>
+      <span class="service-tag">تاكسي في أي وقت</span>
+      <span class="service-tag">تاكسي 24 ساعة</span>
+      <span class="service-tag">سيارة أجرة الكويت</span>
+      <span class="service-tag">رقم تاكسي الكويت</span>
+      <span class="service-tag">تاكسي حولي</span>
+      <span class="service-tag">تاكسي السالمية</span>
+      <span class="service-tag">تاكسي الفروانية</span>
+      <span class="service-tag">تاكسي الجهراء</span>
+      <span class="service-tag">تاكسي مطار الكويت</span>
+      <span class="service-tag">تاكسي عائلي</span>
+      <span class="service-tag">طلبات تاكسي</span>
+      <span class="service-tag">60640760</span>
+    </div>
+  </div>
+
+  <div class="floating-btns">
+    <button class="floating-btn floating-secondary" onclick="makePhoneCall('60640760')"><i class="fas fa-phone"></i> اتصل الآن</button>
+    <button class="floating-btn floating-whatsapp" onclick="trackWhatsAppClick('https://wa.me/96560640760')"><i class="fab fa-whatsapp"></i> واتساب</button>
+  </div>
+
+  <div class="simple-footer">
+    <p>🚖 تاكسي الكويت - تاكسي في أي وقت - يجيك الحين وين ماكنت - خدمة 24 ساعة - 60640760 🚖</p>
+    <div class="footer-phone" onclick="makePhoneCall('60640760')"><i class="fas fa-phone"></i> 60640760</div>
+    <p>خدمة سريعة - أسعار مناسبة - تغطية جميع مناطق الكويت</p>
+    <p>جميع الحقوق محفوظة © 2026 | تاكسي الكويت - رقم الخدمة 60640760</p>
+  </div>
+
+  <script>
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      if (typeof gtag_report_conversion === 'function') {
+        gtag_report_conversion();
+      }
+      alert('✅ شكراً لتواصلك! سيتم إرسال التاكسي إليك فوراً.');
+      this.reset();
+    });
+  </script>
+</body>
+</html>
